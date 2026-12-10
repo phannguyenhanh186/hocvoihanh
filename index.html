@@ -1,30 +1,83 @@
-<!doctype html>
-<html lang="vi">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Giáo viên · Bảng điều khiển</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <script type="text/javascript">
-      // Restores the real path after 404.html's GitHub Pages SPA redirect
-      // (see public/404.html). No-op on a normal load.
-      (function (l) {
-        if (l.search[1] === "/") {
-          var decoded = l.search
-            .slice(1)
-            .split("&")
-            .map(function (s) {
-              return s.replace(/~and~/g, "&");
-            })
-            .join("?");
-          window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash);
-        }
-      })(window.location);
-    </script>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>hocvoihanh classes — Learn Vietnamese with Hạnh</title>
+<meta name="description" content="Small-group and private Vietnamese classes online with Hạnh. Real-life conversation, clear pronunciation, and a friendly WhatsApp community." />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<meta property="og:title" content="hocvoihanh classes — Learn Vietnamese with Hạnh" />
+<meta property="og:description" content="Small-group and private Vietnamese classes online. Chat with Hạnh on WhatsApp." />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top">hocvoihanh</a>
+  <a class="l" href="#about">About</a><a class="l" href="#classes">Classes</a><a class="l" href="#how">How it works</a><a class="l" href="#contact">Contact</a>
+  <a class="btn" href="https://wa.me/84000000000" target="_blank" rel="noopener">Chat on WhatsApp</a>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">Online Vietnamese classes</span>
+    <h1>Learn Vietnamese <span class="hl">beyond textbooks</span></h1>
+    <p class="lead">Small-group and private classes focused on the Vietnamese you actually hear and use — pronunciation, pronouns, and real conversations from day one.</p>
+    <a class="btn" href="https://wa.me/84000000000" target="_blank" rel="noopener">Book a free trial on WhatsApp →</a>
+    <a class="btn alt" href="#classes">See classes</a>
+  </div>
+  <div class="stack" aria-hidden="true">
+    <div class="c c1">Chào bạn!<small>Hi, friend!</small></div>
+    <div class="c c2">Bạn khoẻ không?<small>How are you?</small></div>
+    <div class="c c3">Mình tên là Linh.<small>My name is Linh.</small></div>
+    <div class="c c4">Cám ơn anh!<small>Thank you!</small></div>
+  </div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap">
+  <div class="photo"><div><b>Your photo here</b><br>Replace this box with a friendly picture of you.</div></div>
+  <div>
+    <span class="eyebrow">About me</span>
+    <h2>Hi, I’m Hạnh — your Vietnamese teacher</h2>
+    <p class="lead" style="max-width:none">I help foreigners speak Vietnamese with confidence. My classes are relaxed and practical: we talk, laugh, make mistakes, and fix them together. Write a short story here about how you started teaching and why you love it.</p>
+    <div class="facts"><span>🇻🇳 Native speaker</span><span>💬 Conversation-first</span><span>👩‍🏫 X years teaching</span></div>
+  </div>
+</div></section>
+
+<section id="classes"><div class="wrap">
+  <span class="eyebrow">Classes</span>
+  <h2>Pick the way you like to learn</h2>
+  <div class="grid">
+    <div class="card k1"><span class="tag">Group · 3–6 people</span><h3>Small group</h3><p>Learn with classmates and practise speaking every session.</p><ul><li>2 sessions / week</li><li>Beginner to intermediate</li><li>Homework after every class</li></ul></div>
+    <div class="card k2"><span class="tag">1 student</span><h3>Private 1-on-1</h3><p>A plan built around your goals, schedule, and pace.</p><ul><li>Flexible time</li><li>Travel, work, or family goals</li><li>Fast feedback on pronunciation</li></ul></div>
+    <div class="card k3"><span class="tag">2 students</span><h3>Pair class</h3><p>Come with a friend or partner and share the cost.</p><ul><li>Flexible time</li><li>Shared lessons, personal attention</li><li>Great for couples and friends</li></ul></div>
+  </div>
+</div></section>
+
+<section id="how" style="padding-top:0"><div class="wrap">
+  <span class="eyebrow">How it works</span>
+  <h2>Three easy steps</h2>
+  <div class="steps">
+    <div class="step"><b>01</b><h3>Message me</h3><p>Say hi on WhatsApp and tell me your level and goals.</p></div>
+    <div class="step"><b>02</b><h3>Free trial</h3><p>Try a short class to check the style, the pace, and the fit.</p></div>
+    <div class="step"><b>03</b><h3>Start learning</h3><p>Join a group or go private, and keep practising between classes.</p></div>
+  </div>
+</div></section>
+
+<section class="wa" id="contact"><div class="wrap">
+  <div>
+    <span class="eyebrow" style="background:#fff">WhatsApp</span>
+    <h2>Chat with me on WhatsApp</h2>
+    <p class="lead" style="color:#2b2a35">Ask questions, check class schedules, or join the community channel for daily Vietnamese tips.</p>
+    <a class="btn" style="background:#fff" href="https://wa.me/84000000000" target="_blank" rel="noopener">Message me →</a>
+    <a class="btn alt" href="https://whatsapp.com/channel/XXXXXXXX" target="_blank" rel="noopener">Join the channel</a>
+  </div>
+  <div class="chat" aria-hidden="true">
+    <div class="b">Chào bạn! Bạn muốn học tiếng Việt không? 😊</div>
+    <div class="b me">Xin chào! I’d like to join a class.</div>
+    <div class="b">Great! What’s your level?</div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© hocvoihanh</span><a href="#top">Back to top ↑</a></div></footer>
+</body>
 </html>
