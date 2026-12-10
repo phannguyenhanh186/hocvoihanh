@@ -2,7 +2,7 @@
 
 Cấu trúc:
 - `index.html` — nội dung trang
-- `css/style.css` — toàn bộ giao diện (màu, font, bố cục)
+- `style.css` — toàn bộ giao diện (màu, font, bố cục)
 - `fonts/` — font Gustavo (tự host, có dấu tiếng Việt)
 - `favicon.svg` — biểu tượng tab
 
