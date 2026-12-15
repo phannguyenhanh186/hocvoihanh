@@ -61,15 +61,27 @@
 <section id="lessons" style="padding-top:0"><div class="wrap">
   <span class="eyebrow">Lessons</span>
   <h2>What you’ll learn</h2>
-  <p class="lead" style="max-width:none">A clear path from your first greeting to everyday conversations. Each level has 10 lessons, about 20 hours in total, at a relaxed 2–4 hours per week.</p>
-  <div class="lv-tabs" role="tablist" aria-label="Course level">
-    <button type="button" role="tab" id="tab-a0" aria-controls="lv-a0" aria-selected="true" class="lv-tab">A0 <small>Beginner</small></button>
-    <button type="button" role="tab" id="tab-a1" aria-controls="lv-a1" aria-selected="false" class="lv-tab">A1 <small>Elementary</small></button>
+  <p class="lead" style="max-width:none">A clear path from your first greeting to confident conversations. Pick a level to see the lessons.</p>
+  <div class="stages">
+    <button type="button" class="stage s1" data-first="a0" data-levels="a0 a1"><span class="ic">🌱</span><b>Mầm</b><small>A0 – A1</small></button>
+    <button type="button" class="stage s2" data-first="a2" data-levels="a2 b1m"><span class="ic">🌿</span><b>Chồi</b><small>A2 – B1-</small></button>
+    <button type="button" class="stage s3" data-first="b1" data-levels="b1 b1p"><span class="ic">🌳</span><b>Cành</b><small>B1 – B1+</small></button>
+    <button type="button" class="stage s4" data-first="b2" data-levels="b2 b2p"><span class="ic">🍃</span><b>Lá</b><small>B2 – B2+</small></button>
   </div>
-  <div class="lv" id="lv-a0" role="tabpanel" aria-labelledby="tab-a0">
-    <div class="lv-head k2"><div><h3>Level A0</h3><p>Vietnamese alphabet, tones and pronunciation, basic greetings, self-introduction, everyday activities, food and drinks, ordering food, numbers, dates and time.</p></div>
-      <dl class="meta"><div><dt>Lessons</dt><dd>10 lessons</dd></div><div><dt>Duration</dt><dd>~20 hours</dd></div><div><dt>Study schedule</dt><dd>2–4 hours/week</dd></div></dl></div>
-    <ol class="lesson-list">
+  <div class="timeline" role="tablist" aria-label="Level">
+    <button type="button" role="tab" class="node" id="tab-a0" aria-controls="lv-a0" aria-selected="false" data-level="a0"><i></i><span>A0</span></button>
+    <button type="button" role="tab" class="node" id="tab-a1" aria-controls="lv-a1" aria-selected="false" data-level="a1"><i></i><span>A1</span></button>
+    <button type="button" role="tab" class="node" id="tab-a2" aria-controls="lv-a2" aria-selected="false" data-level="a2"><i></i><span>A2</span></button>
+    <button type="button" role="tab" class="node" id="tab-b1m" aria-controls="lv-b1m" aria-selected="false" data-level="b1m"><i></i><span>B1-</span></button>
+    <button type="button" role="tab" class="node" id="tab-b1" aria-controls="lv-b1" aria-selected="false" data-level="b1"><i></i><span>B1</span></button>
+    <button type="button" role="tab" class="node" id="tab-b1p" aria-controls="lv-b1p" aria-selected="false" data-level="b1p"><i></i><span>B1+</span></button>
+    <button type="button" role="tab" class="node" id="tab-b2" aria-controls="lv-b2" aria-selected="false" data-level="b2"><i></i><span>B2</span></button>
+    <button type="button" role="tab" class="node" id="tab-b2p" aria-controls="lv-b2p" aria-selected="false" data-level="b2p"><i></i><span>B2+</span></button>
+  </div>
+  <div class="lv" id="lv-a0" role="tabpanel" aria-labelledby="tab-a0" hidden>
+    <div class="lv-info"><div class="lv-text"><span class="kick">Level</span><h3>A0</h3><p>Vietnamese alphabet, tones and pronunciation, basic greetings, self-introduction, everyday activities, food and drinks, ordering food, numbers, dates and time.</p></div>
+      <ul class="meta"><li><span class="mi">📚</span><div><b>10 lessons</b><small>Lessons</small></div></li><li><span class="mi">⏱️</span><div><b>~20 hours</b><small>Duration</small></div></li><li><span class="mi">📅</span><div><b>2-4 hours/week</b><small>Study schedule</small></div></li></ul></div>
+    <div class="lv-body"><ol class="lesson-list">
       <li><b>0</b><div><h4>Phát âm</h4><p>Introduction to the Vietnamese alphabet, tones and pronunciation rules.</p></div></li>
       <li><b>1</b><div><h4>Chào bạn, bạn khoẻ không?</h4><p>Greetings, personal pronouns, introducing yourself, asking about names and occupations.</p></div></li>
       <li><b>2</b><div><h4>Hôm nay bạn có đi làm không?</h4><p>Everyday activities, places, and asking and answering yes/no questions.</p></div></li>
@@ -81,7 +93,7 @@
       <li><b>8</b><div><h4>Sinh nhật của bạn là ngày mấy?</h4><p>Larger numbers, dates, birthdays and talking about personal plans.</p></div></li>
       <li><b>9</b><div><h4>Bây giờ là mấy giờ?</h4><p>Telling the time, daily schedules and making appointments.</p></div></li>
     </ol>
-    <details class="gram"><summary>Grammar highlights <span class="car">▾</span></summary><ul>
+    <aside class="gram"><h4>Grammar highlights</h4><ul>
       <li>Personal pronouns and forms of address (mình, bạn, anh, chị, em, etc.)</li>
       <li>Introducing names and occupations with là</li>
       <li>Verb combinations with đi (đi làm, đi học, đi chơi, etc.)</li>
@@ -98,12 +110,12 @@
       <li>Time expressions (hôm nay, hôm qua, ngày mai)</li>
       <li>Expressing plans with tính + verb</li>
       <li>Expressing dates and time (vào, lúc, giờ, phút, rưỡi)</li>
-    </ul></details>
+    </ul></aside></div>
   </div>
   <div class="lv" id="lv-a1" role="tabpanel" aria-labelledby="tab-a1" hidden>
-    <div class="lv-head k3"><div><h3>Level A1</h3><p>Family, nationalities, personal relationships, skills and abilities, past events and future plans, transportation, food descriptions, feelings, weather and everyday obligations.</p></div>
-      <dl class="meta"><div><dt>Lessons</dt><dd>10 lessons</dd></div><div><dt>Duration</dt><dd>~20 hours</dd></div><div><dt>Study schedule</dt><dd>2–4 hours/week</dd></div></dl></div>
-    <ol class="lesson-list">
+    <div class="lv-info"><div class="lv-text"><span class="kick">Level</span><h3>A1</h3><p>Family, nationalities, personal relationships, skills and abilities, past events and future plans, transportation, food descriptions, feelings, weather and everyday obligations.</p></div>
+      <ul class="meta"><li><span class="mi">📚</span><div><b>10 lessons</b><small>Lessons</small></div></li><li><span class="mi">⏱️</span><div><b>~20 hours</b><small>Duration</small></div></li><li><span class="mi">📅</span><div><b>2-4 hours/week</b><small>Study schedule</small></div></li></ul></div>
+    <div class="lv-body"><ol class="lesson-list">
       <li><b>10</b><div><h4>Mẹ của bạn bao nhiêu tuổi?</h4><p>Family members, family relationships, possession, and asking and talking about age.</p></div></li>
       <li><b>11</b><div><h4>Khi nào bạn đi Việt Nam?</h4><p>Past and future time expressions, talking about plans and asking when an event takes place.</p></div></li>
       <li><b>12</b><div><h4>Anh ấy là người Pháp đúng không?</h4><p>Countries, nationalities, talking about other people and confirming information.</p></div></li>
@@ -115,7 +127,7 @@
       <li><b>18</b><div><h4>Ra ngoài phải mang áo mưa tại vì trời mưa.</h4><p>Describing the weather, expressing obligations and talking about things to bring or wear.</p></div></li>
       <li><b>19</b><div><h4>Ôn tập</h4><p>Comprehensive review of A0–A1 through everyday conversations, listening, reading and practical speaking activities.</p></div></li>
     </ol>
-    <details class="gram"><summary>Grammar highlights <span class="car">▾</span></summary><ul>
+    <aside class="gram"><h4>Grammar highlights</h4><ul>
       <li>Expressing possession with của</li>
       <li>Asking about age and quantity (bao nhiêu tuổi?, mấy người?)</li>
       <li>Past, present and future time expressions (trước, nay, sau)</li>
@@ -137,7 +149,25 @@
       <li>Describing the weather (trời + weather expression)</li>
       <li>Expressing obligation and lack of necessity (phải, không phải)</li>
       <li>Expressing carrying and wearing with mang</li>
-    </ul></details>
+    </ul></aside></div>
+  </div>
+  <div class="lv" id="lv-a2" role="tabpanel" aria-labelledby="tab-a2" hidden>
+    <div class="lv-info soon-info"><div class="lv-text"><span class="kick">Level</span><h3>A2</h3><p>Lessons for this level are coming soon.</p></div></div>
+  </div>
+  <div class="lv" id="lv-b1m" role="tabpanel" aria-labelledby="tab-b1m" hidden>
+    <div class="lv-info soon-info"><div class="lv-text"><span class="kick">Level</span><h3>B1-</h3><p>Lessons for this level are coming soon.</p></div></div>
+  </div>
+  <div class="lv" id="lv-b1" role="tabpanel" aria-labelledby="tab-b1" hidden>
+    <div class="lv-info soon-info"><div class="lv-text"><span class="kick">Level</span><h3>B1</h3><p>Lessons for this level are coming soon.</p></div></div>
+  </div>
+  <div class="lv" id="lv-b1p" role="tabpanel" aria-labelledby="tab-b1p" hidden>
+    <div class="lv-info soon-info"><div class="lv-text"><span class="kick">Level</span><h3>B1+</h3><p>Lessons for this level are coming soon.</p></div></div>
+  </div>
+  <div class="lv" id="lv-b2" role="tabpanel" aria-labelledby="tab-b2" hidden>
+    <div class="lv-info soon-info"><div class="lv-text"><span class="kick">Level</span><h3>B2</h3><p>Lessons for this level are coming soon.</p></div></div>
+  </div>
+  <div class="lv" id="lv-b2p" role="tabpanel" aria-labelledby="tab-b2p" hidden>
+    <div class="lv-info soon-info"><div class="lv-text"><span class="kick">Level</span><h3>B2+</h3><p>Lessons for this level are coming soon.</p></div></div>
   </div>
 </div></section>
 <section id="how" style="padding-top:0"><div class="wrap">
@@ -174,10 +204,13 @@ document.addEventListener('click',function(){set(false)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();
 </script>
 <script>
-(function(){var tabs=document.querySelectorAll('.lv-tab');
-function show(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);document.getElementById(x.getAttribute('aria-controls')).hidden=!on})}
-tabs.forEach(function(t,i){t.addEventListener('click',function(){show(t)});
-t.addEventListener('keydown',function(e){var k=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(k){var n=tabs[(i+k+tabs.length)%tabs.length];n.focus();show(n)}})})})();
+(function(){var nodes=[].slice.call(document.querySelectorAll('.node')),stages=document.querySelectorAll('.stage');
+function show(id,focus){nodes.forEach(function(n){var on=n.dataset.level===id;n.setAttribute('aria-selected',on);n.tabIndex=on?0:-1;document.getElementById('lv-'+n.dataset.level).hidden=!on;if(on&&focus)n.focus()});
+stages.forEach(function(s){s.classList.toggle('on',s.dataset.levels.split(' ').indexOf(id)>-1)})}
+nodes.forEach(function(n,i){n.addEventListener('click',function(){show(n.dataset.level)});
+n.addEventListener('keydown',function(e){var k=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(k){e.preventDefault();show(nodes[(i+k+nodes.length)%nodes.length].dataset.level,true)}})});
+stages.forEach(function(s){s.addEventListener('click',function(){show(s.dataset.first)})});
+show('a1');})();
 </script>
 </body>
 </html>
