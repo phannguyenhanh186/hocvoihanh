@@ -1,111 +1,183 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>hoc voi hanh — Learn Vietnamese beyond textbooks</title>
-  <meta name="description" content="Build real-world Vietnamese with lessons, reading materials, native audio, and practical exercises." />
-  <link rel="stylesheet" href="style.css?v=20261210e" />
-  <style>
-  .rm-block { cursor: default; }
-  .rm-block:hover { transform: none; }
-  .rm-cta { margin-top: 14px; display: inline-block; }
-  .rm-lesson.is-soon { opacity: .6; cursor: default; }
-  .rm-lesson.is-soon .rm-soon { display: inline-block; margin-top: 4px; }
-  </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>hocvoihanh classes — Learn Vietnamese with Hạnh</title>
+<meta name="description" content="Small-group and private Vietnamese classes online with Hạnh. Real-life conversation, clear pronunciation, and a friendly WhatsApp community." />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<meta property="og:title" content="hocvoihanh classes — Learn Vietnamese with Hạnh" />
+<meta property="og:description" content="Small-group and private Vietnamese classes online. Chat with Hạnh on WhatsApp." />
+<link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="lp-nav">
-    <div class="lp-wrap lp-nav-in">
-      <a class="lp-brand" href="index.html">hocvoihanh</a>
-      <a class="lp-link" href="#levels">Levels</a>
-      <a class="lp-link" href="#how">How it works</a>
-      <a class="lp-btn" href="lessons.html?level=mam">Start learning</a>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top">hocvoihanh</a>
+  <a class="l" href="#about">About</a><a class="l" href="#classes">Classes</a><a class="l" href="#lessons">Lessons</a><a class="l" href="#how">How it works</a><a class="l" href="#contact">Contact</a>
+  <a class="btn" href="https://wa.me/842010732" target="_blank" rel="noopener">Chat on WhatsApp</a>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">Online Vietnamese classes</span>
+    <h1>Learn Vietnamese <span class="hl">beyond textbooks</span></h1>
+    <p class="lead">Small-group and private classes focused on the Vietnamese you actually hear and use — pronunciation, pronouns, and real conversations from day one.</p>
+    <div class="dd" id="dd">
+      <button class="btn" type="button" id="ddBtn" aria-haspopup="true" aria-expanded="false">Consultation &amp; Registration <span class="car">▾</span></button>
+      <div class="dd-menu" role="menu">
+        <a role="menuitem" href="https://wa.me/842010732" target="_blank" rel="noopener">WhatsApp</a>
+        <a role="menuitem" href="https://instagram.com/hocvoihanh.vn" target="_blank" rel="noopener">Instagram</a>
+      </div>
     </div>
-  </header>
+    <a class="btn alt" href="#classes">See classes</a>
+  </div>
+  <div class="stack" aria-hidden="true">
+    <div class="c c1">Chào bạn!<small>Hi, friend!</small></div>
+    <div class="c c2">Bạn khoẻ không?<small>How are you?</small></div>
+    <div class="c c3">Mình tên là Hạnh.<small>My name is Hạnh.</small></div>
+  </div>
+</div></section>
 
-  <main>
-    <section class="lp-hero"><div class="lp-wrap lp-hero-in">
-      <div>
-        <span class="lp-eyebrow">Free Vietnamese lessons</span>
-        <h1>Your Vietnamese journey, <span class="lp-hl">ready whenever you are</span></h1>
-        <p class="lp-lead">Whoever you are, wherever you are — if you're ready to learn, we've got everything you need to effectively learn Vietnamese at your own pace.</p>
-        <a class="lp-btn" href="lessons.html?level=mam">Start with Mầm →</a>
-        <a class="lp-btn lp-alt" href="#levels">See levels</a>
-      </div>
-      <div class="lp-stack" aria-hidden="true">
-        <div class="lp-c lp-c1">Chào bạn!<small>Hi, friend!</small></div>
-        <div class="lp-c lp-c2">Bạn khoẻ không?<small>How are you?</small></div>
-        <div class="lp-c lp-c3">Mình tên là Hạnh.<small>My name is Hạnh.</small></div>
-      </div>
-    </div></section>
+<section class="about" id="about"><div class="wrap">
+  <div class="photo"><img src="images/hanh.jpg" alt="Hạnh"></div>
+  <div>
+    <span class="eyebrow">About me</span>
+    <h2>Hi, I’m Hạnh — your Vietnamese teacher</h2>
+    <p class="lead" style="max-width:none">I help foreigners speak Vietnamese with confidence. My classes are relaxed and practical: we talk, laugh, make mistakes, and fix them together.</p>
+    <div class="facts"><span>🇻🇳 Native speaker</span><span>💬 Conversation-first</span><span>👩‍🏫 3 years teaching</span></div>
+  </div>
+</div></section>
 
-    <section class="lp-sec" id="levels"><div class="lp-wrap">
-      <span class="lp-eyebrow">Levels</span>
-      <h2 class="lp-h2">Vietnamese learning roadmap</h2>
-      <div class="rm-blocks" id="rmBlocks"></div>
-      <div class="rm-line" id="rmLine"></div>
-      <div id="rmDetail"></div>
-    </div></section>
+<section id="classes"><div class="wrap">
+  <span class="eyebrow">Classes</span>
+  <h2>Pick the way you like to learn</h2>
+  <div class="grid">
+    <div class="card k2"><span class="tag">1 student · Open</span><h3>Private 1-on-1</h3><p>A plan built around your goals, schedule, and pace.</p><ul><li>Flexible time</li><li>Travel, work, or family goals</li><li>Fast feedback on pronunciation</li></ul></div>
+    <div class="card k1 soon"><span class="tag">Group · 3–6 people · Not open yet</span><h3>Small group</h3><p>Learn with classmates and practise speaking every session.</p><ul><li>2–3 sessions / week, 2 hours each</li><li>Beginner to intermediate</li><li>Homework after every class</li></ul></div>
+    <div class="card k3 soon"><span class="tag">2 students · Not open yet</span><h3>Pair class</h3><p>Come with a friend or partner and share the cost.</p><ul><li>Shared lessons, personal attention</li><li>Great for couples and friends</li></ul></div>
+  </div>
+</div></section>
 
-    <section class="lp-sec" id="how" style="padding-top:0"><div class="lp-wrap">
-      <span class="lp-eyebrow">How it works</span>
-      <h2 class="lp-h2">Three easy steps</h2>
-      <div class="lp-steps">
-        <div class="lp-step"><b>01</b><h3>Pick your level</h3><p>Start with Mầm if you are new to Vietnamese sounds and words.</p></div>
-        <div class="lp-step"><b>02</b><h3>Learn step by step</h3><p>Short lessons with native audio and clear, practical explanations.</p></div>
-        <div class="lp-step"><b>03</b><h3>Practise and review</h3><p>Do the exercises, then use each lesson's summary to review.</p></div>
-      </div>
-    </div></section>
+<section id="lessons" style="padding-top:0"><div class="wrap">
+  <span class="eyebrow">Lessons</span>
+  <h2>What you’ll learn</h2>
+  <p class="lead" style="max-width:none">A clear path from your first greeting to everyday conversations. Each level has 10 lessons, about 20 hours in total, at a relaxed 2–4 hours per week.</p>
+  <div class="lv-tabs" role="tablist" aria-label="Course level">
+    <button type="button" role="tab" id="tab-a0" aria-controls="lv-a0" aria-selected="true" class="lv-tab">A0 <small>Beginner</small></button>
+    <button type="button" role="tab" id="tab-a1" aria-controls="lv-a1" aria-selected="false" class="lv-tab">A1 <small>Elementary</small></button>
+  </div>
+  <div class="lv" id="lv-a0" role="tabpanel" aria-labelledby="tab-a0">
+    <div class="lv-head k2"><div><h3>Level A0</h3><p>Vietnamese alphabet, tones and pronunciation, basic greetings, self-introduction, everyday activities, food and drinks, ordering food, numbers, dates and time.</p></div>
+      <dl class="meta"><div><dt>Lessons</dt><dd>10 lessons</dd></div><div><dt>Duration</dt><dd>~20 hours</dd></div><div><dt>Study schedule</dt><dd>2–4 hours/week</dd></div></dl></div>
+    <ol class="lesson-list">
+      <li><b>0</b><div><h4>Phát âm</h4><p>Introduction to the Vietnamese alphabet, tones and pronunciation rules.</p></div></li>
+      <li><b>1</b><div><h4>Chào bạn, bạn khoẻ không?</h4><p>Greetings, personal pronouns, introducing yourself, asking about names and occupations.</p></div></li>
+      <li><b>2</b><div><h4>Hôm nay bạn có đi làm không?</h4><p>Everyday activities, places, and asking and answering yes/no questions.</p></div></li>
+      <li><b>3</b><div><h4>Buổi sáng chị thích ăn gì?</h4><p>Common food and drinks, daily meals, and expressing likes and dislikes.</p></div></li>
+      <li><b>4</b><div><h4>Bạn ăn cơm chưa?</h4><p>Talking about completed activities and asking whether something has been done.</p></div></li>
+      <li><b>5</b><div><h4>Bạn đang ở đâu?</h4><p>Talking about ongoing activities, asking about locations and describing where people are.</p></div></li>
+      <li><b>6</b><div><h4>Cho em hai tô phở và một ly trà đá.</h4><p>Numbers, quantities, ordering food and drinks, making requests, asking for prices and paying the bill.</p></div></li>
+      <li><b>7</b><div><h4>Em thường đi chơi vào tối Chủ Nhật.</h4><p>Days of the week, parts of the day, daily routines and habits.</p></div></li>
+      <li><b>8</b><div><h4>Sinh nhật của bạn là ngày mấy?</h4><p>Larger numbers, dates, birthdays and talking about personal plans.</p></div></li>
+      <li><b>9</b><div><h4>Bây giờ là mấy giờ?</h4><p>Telling the time, daily schedules and making appointments.</p></div></li>
+    </ol>
+    <details class="gram"><summary>Grammar highlights <span class="car">▾</span></summary><ul>
+      <li>Personal pronouns and forms of address (mình, bạn, anh, chị, em, etc.)</li>
+      <li>Introducing names and occupations with là</li>
+      <li>Verb combinations with đi (đi làm, đi học, đi chơi, etc.)</li>
+      <li>Affirmative and negative sentences (có, không)</li>
+      <li>Yes/no questions (có…không?)</li>
+      <li>Question words (gì, đâu, mấy, bao nhiêu)</li>
+      <li>Expressing preferences (thích, không thích)</li>
+      <li>Expressing completion (rồi, chưa, …chưa?)</li>
+      <li>Expressing ongoing actions with đang</li>
+      <li>Expressing location with ở</li>
+      <li>Numbers, classifiers and quantities (tô, ly, ít, nhiều)</li>
+      <li>Making requests (cho + pronoun, thêm)</li>
+      <li>Expressing frequency (thường, không thường)</li>
+      <li>Time expressions (hôm nay, hôm qua, ngày mai)</li>
+      <li>Expressing plans with tính + verb</li>
+      <li>Expressing dates and time (vào, lúc, giờ, phút, rưỡi)</li>
+    </ul></details>
+  </div>
+  <div class="lv" id="lv-a1" role="tabpanel" aria-labelledby="tab-a1" hidden>
+    <div class="lv-head k3"><div><h3>Level A1</h3><p>Family, nationalities, personal relationships, skills and abilities, past events and future plans, transportation, food descriptions, feelings, weather and everyday obligations.</p></div>
+      <dl class="meta"><div><dt>Lessons</dt><dd>10 lessons</dd></div><div><dt>Duration</dt><dd>~20 hours</dd></div><div><dt>Study schedule</dt><dd>2–4 hours/week</dd></div></dl></div>
+    <ol class="lesson-list">
+      <li><b>10</b><div><h4>Mẹ của bạn bao nhiêu tuổi?</h4><p>Family members, family relationships, possession, and asking and talking about age.</p></div></li>
+      <li><b>11</b><div><h4>Khi nào bạn đi Việt Nam?</h4><p>Past and future time expressions, talking about plans and asking when an event takes place.</p></div></li>
+      <li><b>12</b><div><h4>Anh ấy là người Pháp đúng không?</h4><p>Countries, nationalities, talking about other people and confirming information.</p></div></li>
+      <li><b>13</b><div><h4>Bạn biết Nghĩa bao lâu rồi?</h4><p>Personal relationships, hobbies, skills, language abilities and expressing how long something has lasted.</p></div></li>
+      <li><b>14</b><div><h4>Đi từ Hà Nội tới Sài Gòn bằng máy bay mất bao lâu?</h4><p>Modes of transportation, travel destinations and asking how long a journey takes.</p></div></li>
+      <li><b>15</b><div><h4>Lát nữa bạn có bận không?</h4><p>Talking about recent and upcoming activities, availability and recently completed actions.</p></div></li>
+      <li><b>16</b><div><h4>Món này hơi mặn</h4><p>Describing food and flavours, expressing degrees of intensity and talking about what one can or cannot do.</p></div></li>
+      <li><b>17</b><div><h4>Dạo này mình thấy mệt.</h4><p>Expressing feelings, physical states, personal opinions and impressions.</p></div></li>
+      <li><b>18</b><div><h4>Ra ngoài phải mang áo mưa tại vì trời mưa.</h4><p>Describing the weather, expressing obligations and talking about things to bring or wear.</p></div></li>
+      <li><b>19</b><div><h4>Ôn tập</h4><p>Comprehensive review of A0–A1 through everyday conversations, listening, reading and practical speaking activities.</p></div></li>
+    </ol>
+    <details class="gram"><summary>Grammar highlights <span class="car">▾</span></summary><ul>
+      <li>Expressing possession with của</li>
+      <li>Asking about age and quantity (bao nhiêu tuổi?, mấy người?)</li>
+      <li>Past, present and future time expressions (trước, nay, sau)</li>
+      <li>Expressing the beginning and end of a time period (đầu, cuối)</li>
+      <li>Asking about time with khi nào</li>
+      <li>Third-person pronouns (anh ấy, chị ấy, etc.)</li>
+      <li>Confirming information (đúng không?, đúng rồi)</li>
+      <li>Expressing ability and knowledge with biết</li>
+      <li>Expressing duration (bao lâu rồi?, hơn + time period)</li>
+      <li>Expressing limitation (chỉ…thôi)</li>
+      <li>Expressing means of transportation with bằng</li>
+      <li>Expressing origin and destination (từ…tới…)</li>
+      <li>Expressing the time required for an activity (mất + time period)</li>
+      <li>Recent and upcoming time expressions (hồi nãy, lát nữa, mới)</li>
+      <li>Expressing completion (xong, mới…xong)</li>
+      <li>Expressing degrees of intensity (hơi, quá)</li>
+      <li>Expressing ability and possibility (verb + được, không + verb + được)</li>
+      <li>Expressing feelings and opinions with thấy</li>
+      <li>Describing the weather (trời + weather expression)</li>
+      <li>Expressing obligation and lack of necessity (phải, không phải)</li>
+      <li>Expressing carrying and wearing with mang</li>
+    </ul></details>
+  </div>
+</div></section>
+<section id="how" style="padding-top:0"><div class="wrap">
+  <span class="eyebrow">How it works</span>
+  <h2>Three easy steps</h2>
+  <div class="steps">
+    <div class="step"><b>01</b><h3>Message me</h3><p>Share your Vietnamese level and your learning goals.</p></div>
+    <div class="step"><b>02</b><h3>A 15-minute meeting</h3><p>Chat with Hạnh to find the class that fits you best.</p></div>
+    <div class="step"><b>03</b><h3>Get tuition info &amp; sign up</h3><p>Receive the tuition information and instructions on how to register.</p></div>
+  </div>
+</div></section>
 
-    <section class="lp-band"><div class="lp-wrap lp-band-in">
-      <div><h2 class="lp-h2">Ready to say “Chào bạn”?</h2><p class="lp-lead" style="margin:0;color:#2b2a35">Your first lesson takes just a few minutes.</p></div>
-      <a class="lp-btn lp-white" href="lessons.html?level=mam">Start learning →</a>
-    </div></section>
-  </main>
-
-  <footer class="footer"><div class="wrap-wide">hoc voi hanh · học đi đôi với hành</div></footer>
-  <script src="pomodoro.js" defer></script>
+<section class="wa" id="contact"><div class="wrap">
+  <div>
+    <span class="eyebrow" style="background:#fff">WhatsApp</span>
+    <h2>Chat with me on WhatsApp</h2>
+    <p class="lead" style="color:#2b2a35">Ask questions and get information about the classes.</p>
+    <a class="btn" style="background:#fff" href="https://wa.me/842010732" target="_blank" rel="noopener">Message me →</a>
+    <a class="btn alt" href="https://instagram.com/hocvoihanh.vn" target="_blank" rel="noopener">Instagram</a>
+  </div>
+  <div class="chat" aria-hidden="true">
+    <div class="b">Chào bạn! Bạn muốn học tiếng Việt không? 😊</div>
+    <div class="b me">Xin chào! I’d like to get information about your classes.</div>
+    <div class="b">Great! Tell me your learning experience and your goals!</div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© hocvoihanh</span><span><a href="https://instagram.com/USERNAME" target="_blank" rel="noopener">Instagram</a> · <a href="https://wa.me/842010732" target="_blank" rel="noopener">WhatsApp</a> · <a href="#top">Back to top ↑</a></span></div></footer>
 <script>
-(function(){
-var D={"levels": [{"id": "mam", "name": "Mầm", "emoji": "🌱", "range": "A0 – A1", "color": "#FAFF94", "subs": ["A0", "A1"]}, {"id": "choi", "name": "Chồi", "emoji": "🌿", "range": "A2 – B1-", "color": "#94CAFF", "subs": ["A2", "B1-"]}, {"id": "canh", "name": "Cành", "emoji": "🌳", "range": "B1 – B1+", "color": "#D1FF94", "subs": ["B1", "B1+"]}, {"id": "la", "name": "Lá", "emoji": "🍃", "range": "B2 – B2+", "color": "#FF9496", "subs": ["B2", "B2+"]}], "subs": {"A0": {"desc": "Vietnamese alphabet, tones and pronunciation, basic greetings, self-introduction, everyday activities, food and drinks, ordering food, numbers, dates and time.", "lessons_count": "10 lessons", "duration": "~20 hours", "schedule": "2-4 hours/week", "chapter": 1, "lessons": [{"n": 0, "t": "Phát âm", "d": "Introduction to the Vietnamese alphabet, tones and pronunciation rules."}, {"n": 1, "t": "Chào bạn, bạn khoẻ không?", "d": "Greetings, personal pronouns, introducing yourself, asking about names and occupations."}, {"n": 2, "t": "Hôm nay bạn có đi làm không?", "d": "Everyday activities, places, and asking and answering yes/no questions."}, {"n": 3, "t": "Buổi sáng chị thích ăn gì?", "d": "Common food and drinks, daily meals, and expressing likes and dislikes."}, {"n": 4, "t": "Bạn ăn cơm chưa?", "d": "Talking about completed activities and asking whether something has been done."}, {"n": 5, "t": "Bạn đang ở đâu?", "d": "Talking about ongoing activities, asking about locations and describing where people are."}, {"n": 6, "t": "Cho em hai tô phở và một ly trà đá.", "d": "Numbers, quantities, ordering food and drinks, making requests, asking for prices and paying the bill."}, {"n": 7, "t": "Em thường đi chơi vào tối Chủ Nhật.", "d": "Days of the week, parts of the day, daily routines and habits."}, {"n": 8, "t": "Sinh nhật của bạn là ngày mấy?", "d": "Larger numbers, dates, birthdays and talking about personal plans."}, {"n": 9, "t": "Bây giờ là mấy giờ?", "d": "Telling the time, daily schedules and making appointments."}], "grammar": ["Personal pronouns and forms of address (mình, bạn, anh, chị, em, etc.)", "Introducing names and occupations with là", "Verb combinations with đi (đi làm, đi học, đi chơi, etc.)", "Affirmative and negative sentences (có, không)", "Yes/no questions (có…không?)", "Question words (gì, đâu, mấy, bao nhiêu)", "Expressing preferences (thích, không thích)", "Expressing completion (rồi, chưa, …chưa?)", "Expressing ongoing actions with đang", "Expressing location with ở", "Numbers, classifiers and quantities (tô, ly, ít, nhiều)", "Making requests (cho + pronoun, thêm)", "Expressing frequency (thường, không thường)", "Time expressions (hôm nay, hôm qua, ngày mai)", "Expressing plans with tính + verb", "Expressing dates and time (vào, lúc, giờ, phút, rưỡi)"]}, "A1": {"desc": "Family, nationalities, personal relationships, skills and abilities, past events and future plans, transportation, food descriptions, feelings, weather and everyday obligations.", "lessons_count": "10 lessons", "duration": "~20 hours", "schedule": "2-4 hours/week", "chapter": 2, "lessons": [{"n": 10, "t": "Mẹ của bạn bao nhiêu tuổi?", "d": "Family members, family relationships, possession, and asking and talking about age."}, {"n": 11, "t": "Khi nào bạn đi Việt Nam?", "d": "Past and future time expressions, talking about plans and asking when an event takes place."}, {"n": 12, "t": "Anh ấy là người Pháp đúng không?", "d": "Countries, nationalities, talking about other people and confirming information."}, {"n": 13, "t": "Bạn biết Nghĩa bao lâu rồi?", "d": "Personal relationships, hobbies, skills, language abilities and expressing how long something has lasted."}, {"n": 14, "t": "Đi từ Hà Nội tới Sài Gòn bằng máy bay mất bao lâu?", "d": "Modes of transportation, travel destinations and asking how long a journey takes."}, {"n": 15, "t": "Lát nữa bạn có bận không?", "d": "Talking about recent and upcoming activities, availability and recently completed actions."}, {"n": 16, "t": "Món này hơi mặn", "d": "Describing food and flavours, expressing degrees of intensity and talking about what one can or cannot do."}, {"n": 17, "t": "Dạo này mình thấy mệt.", "d": "Expressing feelings, physical states, personal opinions and impressions."}, {"n": 18, "t": "Ra ngoài phải mang áo mưa tại vì trời mưa.", "d": "Describing the weather, expressing obligations and talking about things to bring or wear."}, {"n": 19, "t": "Ôn tập", "d": "Comprehensive review of A0–A1 through everyday conversations, listening, reading and practical speaking activities.", "soon": true}], "grammar": ["Expressing possession with của", "Asking about age and quantity (bao nhiêu tuổi?, mấy người?)", "Past, present and future time expressions (trước, nay, sau)", "Expressing the beginning and end of a time period (đầu, cuối)", "Asking about time with khi nào", "Third-person pronouns (anh ấy, chị ấy, etc.)", "Confirming information (đúng không?, đúng rồi)", "Expressing ability and knowledge with biết", "Expressing duration (bao lâu rồi?, hơn + time period)", "Expressing limitation (chỉ…thôi)", "Expressing means of transportation with bằng", "Expressing origin and destination (từ…tới…)", "Expressing the time required for an activity (mất + time period)", "Recent and upcoming time expressions (hồi nãy, lát nữa, mới)", "Expressing completion (xong, mới…xong)", "Expressing degrees of intensity (hơi, quá)", "Expressing ability and possibility (verb + được, không + verb + được)", "Expressing feelings and opinions with thấy", "Describing the weather (trời + weather expression)", "Expressing obligation and lack of necessity (phải, không phải)", "Expressing carrying and wearing with mang"]}}};
-var blocks=document.getElementById('rmBlocks'),line=document.getElementById('rmLine'),detail=document.getElementById('rmDetail');
-var cur='A0';
-function levelOf(s){return D.levels.filter(function(l){return l.subs.indexOf(s)>-1})[0]}
-function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
-function render(){
-  blocks.innerHTML='';line.innerHTML='';
-  D.levels.forEach(function(l,i){
-    // Nút Mầm / Chồi / Cành / Lá chỉ để minh hoạ; chọn cấp con (A0, A1, B1, ...) ở hàng nút bên dưới
-    var b=el('div','rm-block'+(levelOf(cur)===l?' on':''));b.style.background=l.color;b.style.setProperty('--h',(150+i*40)+'px');
-    b.appendChild(el('span','rm-emoji',l.emoji));b.appendChild(el('b','rm-name',l.name));b.appendChild(el('span','rm-range',l.range));blocks.appendChild(b);
-    var g=el('div','rm-grp');
-    l.subs.forEach(function(s){var d=el('button','rm-dot'+(s===cur?' on':''));d.type='button';d.appendChild(el('i'));d.appendChild(el('span','',s));d.addEventListener('click',function(){cur=s;render()});g.appendChild(d)});
-    line.appendChild(g);
-  });
-  detail.innerHTML='';
-  var card=el('div','rm-card');var info=el('div','rm-info');
-  info.appendChild(el('small','','LEVEL'));info.appendChild(el('h3','',cur));
-  var S=D.subs[cur];
-  if(S){
-    info.appendChild(el('p','',S.desc));
-    var cta=el('a','lp-btn rm-cta','View lesson list →');cta.href='lessons.html?level=mam#chuong'+S.chapter;info.appendChild(cta);
-    card.appendChild(info);
-    var st=el('div','rm-stats');
-    [['📚',S.lessons_count,'Lessons'],['⏱️',S.duration,'Duration'],['📅',S.schedule,'Study schedule']].forEach(function(x){
-      var r=el('div','rm-stat');r.appendChild(el('span','rm-ico',x[0]));var t=el('div');t.appendChild(el('b','',x[1]));t.appendChild(el('small','',x[2]));r.appendChild(t);st.appendChild(r)});
-    card.appendChild(st);detail.appendChild(card);
-    var two=el('div','rm-two'),list=el('div','rm-list');
-    S.lessons.forEach(function(x){
-      var a=el(x.soon?'div':'a','rm-lesson'+(x.soon?' is-soon':''));if(!x.soon)a.href='bai.html?level=mam&id=b'+x.n;
-      a.appendChild(el('span','rm-num',x.n));var t=el('div');t.appendChild(el('b','',x.t));t.appendChild(el('p','',x.d));if(x.soon)t.appendChild(el('span','rm-soon','Coming soon'));a.appendChild(t);list.appendChild(a)});
-    var gr=el('div','rm-gram');gr.appendChild(el('h4','','Grammar highlights'));var ul=el('ul');S.grammar.forEach(function(x){ul.appendChild(el('li','',x))});gr.appendChild(ul);
-    two.appendChild(list);two.appendChild(gr);detail.appendChild(two);
-  }else{
-    info.appendChild(el('p','','Content for level '+cur+' will be added later.'));info.appendChild(el('span','rm-soon','Coming soon'));card.appendChild(info);detail.appendChild(card);
-  }
-}
-render();})();
+(function(){var d=document.getElementById('dd'),b=document.getElementById('ddBtn');
+function set(o){d.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}
+b.addEventListener('click',function(e){e.stopPropagation();set(!d.classList.contains('open'))});
+document.addEventListener('click',function(){set(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();
+</script>
+<script>
+(function(){var tabs=document.querySelectorAll('.lv-tab');
+function show(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);document.getElementById(x.getAttribute('aria-controls')).hidden=!on})}
+tabs.forEach(function(t,i){t.addEventListener('click',function(){show(t)});
+t.addEventListener('keydown',function(e){var k=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(k){var n=tabs[(i+k+tabs.length)%tabs.length];n.focus();show(n)}})})})();
 </script>
 </body>
 </html>
